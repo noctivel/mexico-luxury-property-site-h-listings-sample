@@ -1,0 +1,29 @@
+column,data_type,description,non_null_pct_full_file
+id,string,"Row identifier of this copy, made by Noctivel. It is not the source's listing number, cannot be turned back into a web address and differs from the identifier of the same row in any other copy or in the full dataset.",100
+operation_type,string,"Operation as the source states it: Venta (sale), Renta (rent) or 'Venta y renta'.",100
+listing_status,string,"Status the source gave the record when it was collected, written in English. Values in the full file: 'active', 1,247 rows. Every row with a status has the same one, so it does not tell which listings were still available.",100
+property_type,string,"Property type in a short common vocabulary (Casa, Casa en condominio, Departamento, Terreno, Local comercial, Oficina, Bodega / Nave industrial, Edificio, Rancho / Finca, Hotel, Consultorio, Desarrollo, Plaza / Centro comercial, Otro).",100
+property_type_source,string,Property type label exactly as the source publishes it.,100
+price_amount,float,Asking price (not a closing price) in price_currency. A value with 10 or more integer digits is not credible and is left empty (none in the full file).,100
+price_currency,string,"USD on every row: the portal was asked for dollars, so the amount may be its own conversion.",100
+location_state,string,"State, written with the names of the 32 federal entities.",100
+location_municipality,string,"Municipality (or Mexico City borough), name as in CONAPO's list of municipalities (2020 marginalization index).",95.83
+location_municipality_code,string,"Five-digit official (INEGI) municipality code, as in CONAPO's list of municipalities (2020 marginalization index).",95.83
+location_municipality_method,string,"How the municipality was assigned: 'source_name' (the source names the municipality, or puts there a locality that the alias table in the README of the full dataset places inside a single municipality of that state) or 'source_city_name' (the source gives no municipality: it is assigned only where the city name the source gives is that of a single official municipality of that state, in full or in its short or long form, or is a locality in the alias table in the README of the full dataset; not checked against the coordinates). Names are compared ignoring accents, case and punctuation. In 41 rows of the full file the match is a short or long form of the official name ('Naucalpan' for 'Naucalpan de Juárez', or the name without 'La' or 'El'), accepted only when a single municipality of the state fits; in 0 rows it comes from the alias table, whose entries apply only within their own state.",95.83
+location_city,string,City or locality as the source names it (not a municipality). Values shaped like a street or house number were emptied.,99.92
+latitude,float,"Latitude as the source publishes it (not verified against the address). Where flag_source_hides_address is 1 it is rounded to 2 decimals (about 1 km). A placeholder point of the source, not the property's, is left empty (9 rows in the full file; see the README of the full dataset).",99.28
+longitude,float,"Longitude as the source publishes it (not verified against the address). Where flag_source_hides_address is 1 it is rounded to 2 decimals (about 1 km). A placeholder point of the source, not the property's, is left empty (9 rows in the full file; see the README of the full dataset).",99.28
+bedrooms,integer,Bedrooms as published. 0 or blank in the source is delivered empty.,82.92
+bathrooms,float,Full bathrooms as published. 0 or blank in the source is delivered empty.,82.6
+area_built_m2,float,"Internal area as published, in square metres. A value with 10 or more integer digits is not credible and is left empty (none in the full file).",85.49
+area_land_m2,float,"External area as published, in square metres. A value with 10 or more integer digits is not credible and is left empty (none in the full file).",76.74
+published_date,date,Date the portal records as the creation of the listing.,100
+updated_date,date,Date the portal records as its last modification.,100
+collected_at,datetime,"When Noctivel's software saved the listing (local time, Mexico).",100
+flag_price_removed,integer,1 when the source's price field held a value of 10 or more digits; it was removed because it is not a credible price and may be a phone number. It is 0 on every row of the full file.,100
+flag_area_anomaly,integer,"1 when an area is negative, between 0 and 5 m², huge, or the placeholder 99,999 m².",100
+flag_bedrooms_default,integer,"1 when a listing of five non-residential types (land, office, shop, warehouse, building) carries bedrooms; check before using.",100
+flag_no_coordinates,integer,1 when there are no coordinates.,100
+flag_coords_repeated,integer,1 when 10 or more listings of the full file share exactly the same coordinates (a development or a default map point). Computed on the unrounded coordinates.,100
+flag_source_hides_address,integer,"1 when the source marks the listing's address as not to be shown. The street is never delivered, and latitude and longitude of these rows are rounded to 2 decimals (about 1 km).",100
+flag_repeated_content,integer,"1 when an earlier row has the same operation, type, price, areas and description. No row is deleted. It was computed with the description, which this edition does not include.",100

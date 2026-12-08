@@ -1,0 +1,70 @@
+state_code,state,property_type,listings
+02,Baja California,Casa,1
+03,Baja California Sur,Casa,63
+03,Baja California Sur,Terreno,49
+03,Baja California Sur,Departamento,40
+05,Coahuila,Terreno,1
+06,Colima,Casa,2
+07,Chiapas,Edificio,1
+09,Ciudad de México,Departamento,112
+09,Ciudad de México,Casa,105
+09,Ciudad de México,Terreno,16
+09,Ciudad de México,Edificio,1
+11,Guanajuato,Casa,112
+11,Guanajuato,Terreno,27
+11,Guanajuato,Departamento,10
+11,Guanajuato,Rancho / Finca,1
+12,Guerrero,Departamento,3
+12,Guerrero,Casa,2
+13,Hidalgo,Casa,5
+13,Hidalgo,Departamento,5
+13,Hidalgo,Oficina,4
+13,Hidalgo,Terreno,2
+13,Hidalgo,Edificio,1
+14,Jalisco,Casa,38
+14,Jalisco,Departamento,16
+14,Jalisco,Terreno,13
+15,Estado de México,Casa,38
+15,Estado de México,Departamento,22
+15,Estado de México,Terreno,9
+16,Michoacán,Casa,20
+16,Michoacán,Terreno,8
+16,Michoacán,Departamento,1
+16,Michoacán,Edificio,1
+16,Michoacán,Oficina,1
+17,Morelos,Casa,19
+17,Morelos,Departamento,9
+17,Morelos,Terreno,4
+17,Morelos,Edificio,1
+17,Morelos,Hotel,1
+18,Nayarit,Casa,12
+18,Nayarit,Terreno,8
+18,Nayarit,Departamento,6
+19,Nuevo León,Terreno,18
+19,Nuevo León,Casa,9
+19,Nuevo León,Departamento,5
+20,Oaxaca,Casa,3
+20,Oaxaca,Terreno,1
+21,Puebla,Casa,12
+21,Puebla,Terreno,6
+21,Puebla,Departamento,1
+21,Puebla,Edificio,1
+21,Puebla,Oficina,1
+22,Querétaro,Casa,55
+22,Querétaro,Terreno,8
+22,Querétaro,Departamento,1
+23,Quintana Roo,Departamento,184
+23,Quintana Roo,Casa,97
+23,Quintana Roo,Terreno,18
+25,Sinaloa,Departamento,1
+26,Sonora,Casa,1
+29,Tlaxcala,Casa,1
+30,Veracruz,Casa,1
+30,Veracruz,Departamento,1
+30,Veracruz,Edificio,1
+31,Yucatán,Casa,20
+31,Yucatán,Departamento,4
+31,Yucatán,Terreno,3
+31,Yucatán,Rancho / Finca,2
+31,Yucatán,Edificio,1
+31,Yucatán,Hotel,1
